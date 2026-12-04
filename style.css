@@ -1,0 +1,145 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f0f4f8;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  background-color: #ffffff;
+  width: 100%;
+  max-width: 400px;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #1d4ed8;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #666666;
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+.input-group {
+  margin-bottom: 16px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  font-size: 14px;
+  color: #333333;
+  margin-bottom: 6px;
+}
+
+input {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 15px;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #1d4ed8;
+}
+
+input.input-error {
+  border-color: #dc2626;
+}
+
+.error {
+  color: #dc2626;
+  font-size: 13px;
+  min-height: 16px;
+  margin-top: 4px;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+button {
+  flex: 1;
+  padding: 11px;
+  font-size: 15px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.calc-btn {
+  background-color: #1d4ed8;
+  color: #ffffff;
+}
+
+.calc-btn:hover {
+  background-color: #1e40af;
+}
+
+.reset-btn {
+  background-color: #e5e7eb;
+  color: #333333;
+}
+
+.reset-btn:hover {
+  background-color: #d1d5db;
+}
+
+.result-box {
+  display: none;
+  margin-top: 22px;
+  padding: 16px;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}
+
+.result-box p {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 8px;
+  font-size: 15px;
+  color: #333333;
+  word-break: break-word;
+}
+
+.result-box .saved {
+  color: #16a34a;
+  font-weight: bold;
+}
+
+.result-box hr {
+  border: none;
+  border-top: 1px dashed #cbd5e1;
+  margin: 10px 0;
+}
+
+.result-box .final {
+  margin-bottom: 0;
+  font-size: 18px;
+  font-weight: bold;
+  color: #1d4ed8;
+}
